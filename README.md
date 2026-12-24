@@ -1,12 +1,20 @@
 # Olá, eu sou o Gabriel Cardoso 👋
 
-**Product Owner Pleno** na Inovvati Tecnologia, onde cuido dos serviços digitais do Detran-MS: Portal e App Meu Detran, Agente Digital MS e Vistoria Veicular. Sou formado em Sistemas de Informação (UFMS) e tenho MBAs em Metodologias Ágeis e em Gestão de Projetos. Antes de produto, passei por suporte, infraestrutura e desenvolvimento full stack.
+**Product Owner Pleno** na Inovvati Tecnologia, onde lidero o time dos serviços digitais do Detran-MS: Portal e App Meu Detran, Agente Digital MS e Vistoria Veicular. São 6 anos como Product Owner e mais de 9 em tecnologia, do setor público ao agronegócio.
+
+Sou formado em Sistemas de Informação (UFMS), tenho MBAs em Metodologias Ágeis e em Gestão de Projetos e estou cursando o MBA em Inteligência Artificial para Negócios. Antes de produto, passei por suporte, infraestrutura e desenvolvimento full stack. Hoje também crio agentes de IA para análise de requisitos, de dados e de código.
 
 🌐 **Portfólio:** [gabrielcardososr.vercel.app](https://gabrielcardososr.vercel.app)  
-💼 **LinkedIn:** [gabriel-cardoso-b970a71a2](https://www.linkedin.com/in/gabriel-cardoso-b970a71a2)  
+💼 **LinkedIn:** [gabrielcardososr](https://www.linkedin.com/in/gabrielcardososr)  
 📫 **E-mail:** gabrielcardosotg11@gmail.com
 
-## Destaques
+## Resultados em produto
+- **App Meu Detran:** acessos mensais 90% maiores no 1º ano do novo app (de 142 mil para 269 mil).
+- **Portal Meu Detran:** visitas mensais 58% maiores no 1º ano do novo portal (de 451 mil para 714 mil).
+- **Cadastro com gov.br:** de 5,5 mil para 51 mil novos cadastros por mês.
+- **Marketplace Agro2Business:** de 85 vendas em 2022 para 374 em 2024.
+
+## Projetos no GitHub
 | Projeto | Sobre |
 |---|---|
 | [TCC: testes automatizados na Agro2Business](https://github.com/gabrielcardososr/TCC-Testes-Automatizados-Na-Agro2Business-Utilizando-RSpec-Capybara-e-Page-Objects) | BDD com Gherkin, RSpec, Capybara e Page Objects num marketplace real |
@@ -17,4 +25,4 @@
 | [Zoológico em Java](https://github.com/gabrielcardososr/Zoologico-Orientado-Objetos-Java) | POO com documentação UML completa |
 
 ## Ferramentas do dia a dia
-Azure DevOps · Power BI · Power Automate · Figma · Bizagi · Scrum · Kanban · SAFe · OKR · SQL · Python · Ruby on Rails
+Azure DevOps · Power BI · Power Automate · Figma · Bizagi · Scrum · Kanban · SAFe · OKR · SQL · Python · Ruby on Rails · Claude · ChatGPT · Copilot
