@@ -5,7 +5,7 @@
 Sou formado em Sistemas de Informação (UFMS), tenho MBAs em Metodologias Ágeis e em Gestão de Projetos e estou cursando o MBA em Inteligência Artificial para Negócios. Antes de produto, passei por suporte, infraestrutura e desenvolvimento full stack. Hoje também crio agentes de IA para análise de requisitos, de dados e de código.
 
 🌐 **Portfólio:** [gabrielcardososr.vercel.app](https://gabrielcardososr.vercel.app)  
-💼 **LinkedIn:** [gabrielcardososr](https://www.linkedin.com/in/gabrielcardososr)  
+💼 **LinkedIn:** [gabrielcardososr](https://www.linkedin.com/in/gabrielcardososr/)  
 📫 **E-mail:** gabrielcardosotg11@gmail.com
 
 ## Resultados em produto
