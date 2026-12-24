@@ -21,8 +21,7 @@ Sou formado em Sistemas de Informação (UFMS), tenho MBAs em Metodologias Ágei
 | [BI: violência contra a mulher](https://github.com/gabrielcardososr/Analise-de-Dados-Violencia-Contra-a-Mulher-Business-Intelligence-SIAD) | ETL em Python, PostgreSQL e dashboards no Apache Superset |
 | [Chatbot de instrumentos musicais](https://github.com/gabrielcardososr/Chatbot-Instrumentos-Musicais-Rede-Neural-Telegram) | Visão computacional com PyTorch num bot do Telegram |
 | [Chatbot de pizzaria](https://github.com/gabrielcardososr/Chatbot-Pizzaria-Telegram-Inteligencia-Artificial) | NLP com KNN e Sentence Transformers |
-| [Masterer](https://github.com/gabrielcardososr/Aplicacao-Web-Masterer) | Aplicação web em Laravel e Docker |
-| [Zoológico em Java](https://github.com/gabrielcardososr/Zoologico-Orientado-Objetos-Java) | POO com documentação UML completa |
+| [Masterer: loja virtual](https://github.com/gabrielcardososr/Aplicacao-Web-Masterer) | E-commerce feito em equipe na UFMS com Laravel, MySQL e Docker. Desenvolvi o carrinho, os pedidos e o cancelamento de compras |
 | [Reconhecimento de notas musicais](https://github.com/gabrielcardososr/Projeto-TCC) | TCC do técnico: análise de áudio com FFT em Python e Java |
 
 ## Ferramentas do dia a dia
