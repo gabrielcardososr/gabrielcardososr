@@ -3,7 +3,7 @@
 **Product Owner Pleno** na Inovvati Tecnologia, onde cuido dos serviços digitais do Detran-MS: Portal e App Meu Detran, Agente Digital MS e Vistoria Veicular. Sou formado em Sistemas de Informação (UFMS) e tenho MBAs em Metodologias Ágeis e em Gestão de Projetos. Antes de produto, passei por suporte, infraestrutura e desenvolvimento full stack.
 
 🌐 **Portfólio:** [gabrielcardososr.vercel.app](https://gabrielcardososr.vercel.app)  
-💼 **LinkedIn:** [gabriel-cardoso-b970a71a2](https://www.linkedin.com/in/gabrielcardososr/)  
+💼 **LinkedIn:** [gabrielcardososr](https://www.linkedin.com/in/gabrielcardososr/)  
 📫 **E-mail:** gabrielcardosotg11@gmail.com
 
 ## Destaques
