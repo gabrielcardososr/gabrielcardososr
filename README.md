@@ -23,6 +23,7 @@ Sou formado em Sistemas de Informação (UFMS), tenho MBAs em Metodologias Ágei
 | [Chatbot de pizzaria](https://github.com/gabrielcardososr/Chatbot-Pizzaria-Telegram-Inteligencia-Artificial) | NLP com KNN e Sentence Transformers |
 | [Masterer](https://github.com/gabrielcardososr/Aplicacao-Web-Masterer) | Aplicação web em Laravel e Docker |
 | [Zoológico em Java](https://github.com/gabrielcardososr/Zoologico-Orientado-Objetos-Java) | POO com documentação UML completa |
+| [Reconhecimento de notas musicais](https://github.com/gabrielcardososr/Projeto-TCC) | TCC do técnico: análise de áudio com FFT em Python e Java |
 
 ## Ferramentas do dia a dia
 Azure DevOps · Power BI · Power Automate · Figma · Bizagi · Scrum · Kanban · SAFe · OKR · SQL · Python · Ruby on Rails · Claude · ChatGPT · Copilot
